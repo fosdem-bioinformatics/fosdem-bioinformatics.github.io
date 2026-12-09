@@ -17,3 +17,7 @@ _Will be roughly valid every year_
 ## Agreements
 
 * If organizers send in a talk, this is disclosed in the admin chatroom.
+
+## Day it self 
+
+* There are papers with time indication for the speakers provided by FOSDEM, don't need to print this yourself
