@@ -9,6 +9,7 @@ _Will be roughly valid every year_
 * 27 October (or earlier): developer rooms issue Calls for Participation
 * 7 December (or earlier): developer rooms publish complete schedules
 * Before December 15: We invite speakers to a social event. This event needs to be booked. We request RSVP (and +n) before ~December 15.
+* RULE We only send the rejections after the confirmation of talks deadline passes, so we can replaces non-0responders with initially rejected talks without rejecting them in between.
 
 ## Gotchas
 
@@ -21,3 +22,5 @@ _Will be roughly valid every year_
 ## Day it self 
 
 * There are papers with time indication for the speakers provided by FOSDEM, don't need to print this yourself
+* Snacks for speakers?
+* Posters with rules for on the doors (need to be printed in advance) [Example](images/devroom_poster2.svg)
