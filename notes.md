@@ -24,3 +24,4 @@ _Will be roughly valid every year_
 * There are papers with time indication for the speakers provided by FOSDEM, don't need to print this yourself
 * Snacks for speakers?
 * Posters with rules for on the doors (need to be printed in advance) [Example](images/devroom_poster2.svg)
+* 10'/5' 2'/stop! minutes remaining A4 (sometimes they are alredy available in the room but that's not a fixed rule AFAIK)
