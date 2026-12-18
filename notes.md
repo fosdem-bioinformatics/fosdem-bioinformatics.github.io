@@ -14,6 +14,7 @@ _Will be roughly valid every year_
 ## Gotchas
 
 * For speakers to accept their invite their talk needs to be in the "Accepted" state in Pretalx.
+* When the talk confirmation deadline expires we immediately reject all talks of speakers that have not responded yet (in pretalx). This prevents (previously experienced) issues with speakers appearing in the system as "accepted" during or even after the schedule creation phase.
 
 ## Agreements
 
